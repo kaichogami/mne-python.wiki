@@ -3,5 +3,4 @@
 - coherence/coherency computation in sensor and source space (with the slepian tapers present in nitime)
 - network / connectivity analysis e.g. using freesurfer parcellation labels
 - Notch like filter for land line correction
-- erpimage à la eeglab
 - add deep structure to source space using freesurfer aseg volume segmentation
