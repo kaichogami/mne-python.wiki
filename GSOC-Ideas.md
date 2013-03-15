@@ -15,9 +15,13 @@ References
 
 Possible Mentor: Alex Gramfort
 
+Possible Candidate: ???
+
 ## Implement fMRI style statistical modelling of random / mixed effects / 2 factors repeated measures ANOVA
 
 Possible Mentor: Denis Engemann, Alex Gramfort
+
+Possible Candidate: ???
 
 This could also imply interfacing with NiPy
 
@@ -25,6 +29,10 @@ This could also imply interfacing with NiPy
 
 Possible Mentor: Alex Gramfort, Eric Larson
 
+Possible Candidate: ???
+
 ## Modeling / Template matching methods for identification / removal / selection of artifacts / signals e.g. ECG, M170
 
 Possible Mentor: Denis Engemann
+
+Possible Candidate: ???
