@@ -1,4 +1,4 @@
-## Implement (time-frequency) beamformers (vector + scalar) based on
+## Implement (time-frequency) beamformers (vector + scalar)
 
 Possible Mentor: Alex Gramfort, Denis Engemann, Eric Larson
 
