@@ -21,7 +21,7 @@ Possible Candidate: ???
 
 Possible Mentor: Denis Engemann, Alex Gramfort
 
-Possible Candidate: ???
+Possible Candidate: Tal Linzen?
 
 This could also imply interfacing with NiPy
 
