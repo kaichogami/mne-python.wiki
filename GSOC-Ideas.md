@@ -19,8 +19,6 @@ Possible Candidate: Mainak Jas (Aalto University, Helsinki)
 
 Goal : The objective of this project is to setup a real-time Magnetoencephalography (rtMEG) processing pipeline able to do standard preprocessing up to supervised learning (classification) using the scikit-learn project (http://scikit-learn.org).
 
-Brief Overview: 
-
 References
 * http://prezi.com/p8vsx2glmaab/meg-real-time-acquisition-processing/
 * http://www.hindawi.com/journals/cin/2011/327953/cta/
