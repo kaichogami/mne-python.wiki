@@ -19,28 +19,34 @@ Possible Candidate: Mainak Jas (Aalto University, Helsinki)
 
 Goal : The objective of this project is to setup a real time MEG processing pipeline able to do standard preprocessing up to supervised learning (classification) using the scikit-learn project (http://scikit-learn.org).
 
-## Support deep structures in source spaces using freesurfer aseg volume segmentation
+## Support deep structures in source spaces
 
 Possible Mentor: Alex Gramfort
 
 Possible Candidate: ???
 
-## Implement fMRI style statistical modelling of random / mixed effects / 2 factors repeated measures ANOVA
+Goal: FreeSurfer provides segmentations of deep brain sructures (aseg volume segmentation). The goal of this project would be to have source spaces restricted to these structures and to combine them with surface based source spaces that MNE commonly uses.
+
+## GLM style analysis
 
 Possible Mentor: Denis Engemann, Alex Gramfort
 
 Possible Candidate: Tal Linzen (NYU)
 
-This could also imply interfacing with NiPy
+Goal : Implement fMRI style statistical modelling of random / mixed effects / 2 factors repeated measures ANOVA. Some projects that would provide building blocks are (NiPy, Statsmodels, Patsy).
 
-## Allow setup source space and compute forward model in Python
+## Forward model in Python
 
 Possible Mentor: Alex Gramfort, Eric Larson
 
 Possible Candidate: ???
+
+Goal : MNE-python does not provide yet routines for forward modeling. The ambition of this project is to port/bind to Python existing C code for forward modeling (Allow setup source space and compute gain matrix).
 
 ## Modeling / Template matching methods for identification / removal / selection of artifacts / signals e.g. ECG, M170
 
 Possible Mentor: Denis Engemann
 
 Possible Candidate: ???
+
+Goal: ...
