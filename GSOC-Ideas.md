@@ -17,11 +17,10 @@ Possible Mentor: Alex Gramfort, Martin Luessi, Christopher Dinh
 
 Possible Candidate: Mainak Jas (Aalto University, Helsinki)
 
-Goal : The objective of this project is to setup a real time MEG processing pipeline able to do standard preprocessing up to supervised learning (classification) using the scikit-learn project (http://scikit-learn.org).
+Goal : The objective of this project is to setup a real-time Magnetoencephalography (rtMEG) processing pipeline able to do standard preprocessing up to supervised learning (classification) using the scikit-learn project (http://scikit-learn.org).
 
 References
-
-http://www.hindawi.com/journals/cin/2011/327953/cta/
+* http://www.hindawi.com/journals/cin/2011/327953/cta/
 
 ## Support deep structures in source spaces
 
