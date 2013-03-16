@@ -1,6 +1,6 @@
 ## Implement (time-frequency) beamformers (vector + scalar)
 
-Possible Mentor: Alex Gramfort, Denis Engemann, Eric Larson
+Possible Mentor: Alex Gramfort, Denis Engemann, Eric Larson, Martin Luessi
 
 Possible Candidate: ???
 
