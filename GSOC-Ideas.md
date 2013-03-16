@@ -11,6 +11,14 @@ References
 - http://www.pnas.org/content/98/2/694.full.pdf
 - http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2426929/
 
+## Real time MEG
+
+Possible Mentor: Alex Gramfort, Martin Luessi, Christopher Dinh
+
+Possible Candidate: Mainak Jas (Aalto University, Helsinki)
+
+Goal : The objective of this project is to setup a real time MEG processing pipeline able to do standard preprocessing up to supervised learning (classification) using the scikit-learn project (http://scikit-learn.org).
+
 ## Support deep structures in source spaces using freesurfer aseg volume segmentation
 
 Possible Mentor: Alex Gramfort
@@ -21,7 +29,7 @@ Possible Candidate: ???
 
 Possible Mentor: Denis Engemann, Alex Gramfort
 
-Possible Candidate: Tal Linzen?
+Possible Candidate: Tal Linzen (NYU)
 
 This could also imply interfacing with NiPy
 
