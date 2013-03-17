@@ -64,7 +64,7 @@ it could be doable to have convenient viz tools runnning in a browser for easy r
 
 See :
 
-https://github.com/ContinuumIO/Bokeh
-https://github.com/rossant/galry
-http://graphics.cs.brown.edu/research/sciviz/newbraininteraction/
-https://github.com/vegardlarsen/MRI-viewer
+- https://github.com/ContinuumIO/Bokeh
+- https://github.com/rossant/galry
+- http://graphics.cs.brown.edu/research/sciviz/newbraininteraction/
+- https://github.com/vegardlarsen/MRI-viewer
