@@ -54,3 +54,17 @@ Possible Mentor: Denis Engemann
 Possible Candidate: ???
 
 Goal: ...
+
+## Web based visualization
+
+Possible Mentor: Alex Gramfort, Eric Larson
+
+Goal: With all the demos of python web based viz (Flask with d3.js, IPython notebook hooks, galry, etc.)
+it could be doable to have convenient viz tools runnning in a browser for easy remote access.
+
+See :
+
+https://github.com/ContinuumIO/Bokeh
+https://github.com/rossant/galry
+http://graphics.cs.brown.edu/research/sciviz/newbraininteraction/
+https://github.com/vegardlarsen/MRI-viewer
