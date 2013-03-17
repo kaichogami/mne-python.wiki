@@ -47,14 +47,6 @@ Possible Candidate: ???
 
 Goal : MNE-python does not provide yet routines for forward modeling. The ambition of this project is to port/bind to Python existing C code for forward modeling (Allow setup source space and compute gain matrix).
 
-## Modeling / Template matching methods for identification / removal / selection of artifacts / signals e.g. ECG, M170
-
-Possible Mentor: Denis Engemann
-
-Possible Candidate: ???
-
-Goal: ...
-
 ## Web based visualization
 
 Possible Mentor: Alex Gramfort, Eric Larson
