@@ -13,7 +13,7 @@ References
 
 ## Real time MEG
 
-Possible Mentor: Alex Gramfort, Martin Luessi, Christopher Dinh
+Possible Mentor: Alex Gramfort, Martin Luessi, Christopher Dinh, Lauri Parkkonen
 
 Possible Candidate: Mainak Jas (Aalto University, Helsinki)
 
