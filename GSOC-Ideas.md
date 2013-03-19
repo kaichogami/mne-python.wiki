@@ -39,7 +39,7 @@ Possible Candidate: Tal Linzen (NYU)
 
 Goal : Implement fMRI style statistical modelling of random / mixed effects / 2 factors repeated measures ANOVA. Some projects that would provide building blocks are (NiPy, Statsmodels, Patsy).
 
-Better tools for continuous single-trial regression, to complement existing between-condition t-tests.
+Better tools for continuous single-trial regression, to complement existing t-tests for factorial designs.
 
 Potentially: interface with lme4 in R for full mixed-effects models with crossed random effects.
 
