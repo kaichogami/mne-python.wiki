@@ -1,3 +1,5 @@
+**Important**: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
+
 ## Implement (time-frequency) beamformers (vector + scalar)
 
 Possible Mentor: Alex Gramfort, Denis Engemann, Eric Larson, Martin Luessi
