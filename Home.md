@@ -1,9 +1,11 @@
 Welcome to the mne-python wiki
 =====================================
 
-`Homepage <http://martinos.org/mne>`_
+Homepage http://martinos.org/mne
 
 [[MNE python features wish list]]
+
+MNE python [[GSOC-ideas]]
 
 [[MNE python useful code snippets and gists]]
 
