@@ -66,3 +66,11 @@ See :
 - https://github.com/rossant/galry
 - http://graphics.cs.brown.edu/research/sciviz/newbraininteraction/
 - https://github.com/vegardlarsen/MRI-viewer
+
+## Implement quality checks with web reports
+
+Possible Mentor: Alex Gramfort
+
+Possible Candidate: ???
+
+Goal: The ambition is to have simple tools to review the quality of a data analysis and report the output as web pages. Something like mne_report.py --subject sample --raw sample_audvis_raw.fif --bem ... --ave sample_audvis-ave.fif
