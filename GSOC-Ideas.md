@@ -4,7 +4,7 @@
 
 Possible Mentor: Alex Gramfort, Denis Engemann, Eric Larson, Martin Luessi
 
-Possible Candidate: Roman Goj
+Possible Candidate: Roman Goj (University of Stirling)
 
 Goal: MNE-python implement time domain beamformers (LCMV). The goal is to extend the beamformer module to support frequency domain implementations
 
