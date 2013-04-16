@@ -54,7 +54,7 @@ Some projects that would provide building blocks are:
 
 Possible Mentor: Alex Gramfort, Eric Larson
 
-Possible Candidate: ???
+Possible Candidate: Junaid Naseer
 
 Goal : MNE-python does not provide yet routines for forward modeling. The ambition of this project is to port/bind to Python existing C code for forward modeling (Allow setup source space and compute gain matrix).
 
