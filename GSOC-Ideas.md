@@ -37,7 +37,7 @@ Goal: FreeSurfer provides segmentations of deep brain sructures (aseg volume seg
 
 Possible Mentor: Denis Engemann, Alex Gramfort
 
-Possible Candidate: Tal Linzen (NYU)
+Possible Candidate: ?
 
 Goal : Implement fMRI style statistical modelling of mixed effects including crossed random effects. 
 A GLM(E) for MEG would allow for creating flexible parametric mass-univariate models of observed MEG data.
