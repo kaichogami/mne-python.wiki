@@ -9,11 +9,7 @@
 
   * Create a new branch maint/X.X eg. maint/0.6. Next step for both branches separately (once with -git, once without)
 
-  * Change the version number in 
-
-    * doc/conf.py
-
-    * ``mne/__init__.py``
+  * Change the version number in ``mne/__init__.py``
 
   * check on python 2.6, 2.7
 
