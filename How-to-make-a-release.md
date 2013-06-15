@@ -5,9 +5,9 @@
 
   * Compile documentation, make sure all examples compile. If sphinx refuses to work generate reference for functions, use sphinx 1.0.0 (which seems to work fine).
 
-  * Tag master with X.X-branching
+  * Tag master with vX.X e.g. v0.6
 
-  * Create a new branch X.X. Next step for both branches separately (once with -git, once without)
+  * Create a new branch maint/X.X eg. maint/0.6. Next step for both branches separately (once with -git, once without)
 
   * Change the version number in 
 
@@ -17,13 +17,11 @@
 
   * check on python 2.6, 2.7
 
-  * Tag X.X branch as X.X.
-
   * then ``python setup.py sdist`` will create a .tar.gz in the dist/ directory.
 
   * untar and test it
 
-  * upload to PyPi with ``python setup.py sdist upload``
+  * upload to PyPi with ``python setup.py sdist register upload``
   
   * hide the old version on the PyPi website
 
