@@ -1,5 +1,5 @@
 - noise covariance automatic regularization using sklearn.covariance.ledoit_wolf
-- (time-frequency) beamformers (vector + scalar)
-- network / connectivity analysis e.g. using freesurfer parcellation labels
 - Notch like filter for land line correction
 - add deep structure to source space using freesurfer aseg volume segmentation
+- multivariate functional connectivity measures such as partial directed coherence
+- support IO with more file formats
