@@ -3,3 +3,4 @@
 - multivariate functional connectivity measures such as partial directed coherence
 - support IO with more file formats (eg. EEG brainvision files and CTF data)
 - project mixed sensor MEG data to virtual magnetometers like mne_analyze. Useful for topograhy with neuromag data.
+- native forward solution calculation
