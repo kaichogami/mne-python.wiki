@@ -4,3 +4,4 @@
 - support IO with more file formats (eg. EEG brainvision files and CTF data)
 - project mixed sensor MEG data to virtual magnetometers like mne_analyze. Useful for topograhy with neuromag data.
 - native forward solution calculation
+- native morph map calculation
