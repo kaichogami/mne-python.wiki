@@ -10,3 +10,9 @@ MNE python [[GSOC-ideas]]
 [[MNE python useful code snippets and gists]]
 
 [[How to make a release]]
+
+
+Troubleshooting
+===============
+
+[[Matplotlib and IPython related issues]]
