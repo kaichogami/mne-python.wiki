@@ -8,29 +8,36 @@ Possible Candidate: ???
 
 Goal: FreeSurfer provides segmentations of deep brain sructures (aseg volume segmentation). The goal of this project would be to have source spaces restricted to these structures and to combine them with surface based source spaces that MNE commonly uses.
 
-## Web based visualization
+## Dipole fitting
+
+Possible Mentor: Alex Gramfort, Eric Larson
+
+Possible Candidate: ???
+
+Goal: MNE-Python has now native support for forward modeling. This allows
+dipole modeling with pure Python code exploiting the optimize module
+in Scipy. A multiresolution approach should be investigated to speedup
+computation and initialize the solver.
+
+## Web access to MEG data (browsing, visualization towards analysis reports)
 
 Possible Mentor: Alex Gramfort, Eric Larson, Denis Engemann
 
-Goal: With all the demos of python web based viz (Flask with d3.js, IPython notebook hooks, galry, etc.)
-it could be doable to have convenient viz tools runnning in a browser for easy remote access.
+Goal: Have a server side that gives you a web access to remote MEG data allowing
+basic visualization (see images in gallery of MNE-Python examples). It would
+serve as the basics of automated HTML reports of MEG/EEG data processing.
 
-See :
+A first step should be to look what's already available for file exploration and viz.
+See all the demos of python web based viz (Flask with d3.js, IPython notebook hooks, galry, etc.).
+
+Some relevant links :
 
 - https://github.com/ContinuumIO/Bokeh
 - https://github.com/rossant/galry
 - http://graphics.cs.brown.edu/research/sciviz/newbraininteraction/
 - https://github.com/vegardlarsen/MRI-viewer
-
-## Implement quality checks with web reports
-
-Possible Mentor: Alex Gramfort, Denis Engemann
-
-Possible Candidate: ???
-
-Goal: The ambition is to have simple tools to review the quality of a data analysis and report the output as web pages. Something like mne_report.py --subject sample --raw sample_audvis_raw.fif --bem ... --ave sample_audvis-ave.fif
-Among other steps the report would include artifact rejection quality using SSP or ICA, checking assumptions for ERF analysis, sensitivity maps, etc. 
-See https://github.com/neurospin/pypreprocess/tree/master/reporting for inspiration.
+- http://jakevdp.github.io (recent blog posts)
+- https://github.com/neurospin/pypreprocess/tree/master/reporting
 
 For a more general approach see: http://neuralensemble.org/sumatra/
 
