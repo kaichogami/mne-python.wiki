@@ -11,6 +11,7 @@ MNE python [[GSOC-ideas]]
 
 [[How to make a release]]
 
+[[Coding sprints]]
 
 Troubleshooting
 ===============
