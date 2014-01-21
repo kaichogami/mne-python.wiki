@@ -10,7 +10,7 @@ Possible people present:
 - Teon Brooks
 - Christian Brodbeck
 - Roman Goj
-- Mainak Jas Paris around HBM preferred, not sure about funding
+- Mainak Jas (Paris around HBM preferred, not sure about funding)
 - Daniel Strohmeier
 - Matti Hamalainen
 - Tal Linzen
