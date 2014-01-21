@@ -3,25 +3,25 @@
 
 Possible people present:
 
-Alexandre Gramfort (Paris after HBM or after Biomag in Canada), No funding need if Paris
-Parkkonen Lauri ???
-Denis Engemann
-Eric Larson
-Teon Brooks
-Christian Brodbeck
-Roman Goj
-Mainak Jas
-Daniel Strohmeier
-Matti Hamalainen
-Tal Linzen
-Marmaduke Woodman
-Jacobo Diego Sitt
-Christoph Dinh
-Romain Trachel
-Andrew Dykstra
-Yousra Bekhti
-Jürgen Dammers
-Praveen Sripad
-Alan Leggitt
-Dan Wakeman
-Hari Bharadwaj
+- Alexandre Gramfort (Paris after HBM or after Biomag in Canada), No funding need if Paris
+- Parkkonen Lauri ???
+- Denis Engemann
+- Eric Larson
+- Teon Brooks
+- Christian Brodbeck
+- Roman Goj
+- Mainak Jas
+- Daniel Strohmeier
+- Matti Hamalainen
+- Tal Linzen
+- Marmaduke Woodman
+- Jacobo Diego Sitt
+- Christoph Dinh
+- Romain Trachel
+- Andrew Dykstra
+- Yousra Bekhti
+- Jürgen Dammers
+- Praveen Sripad
+- Alan Leggitt
+- Dan Wakeman
+- Hari Bharadwaj
