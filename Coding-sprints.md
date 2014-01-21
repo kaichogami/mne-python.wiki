@@ -24,7 +24,7 @@ Possible people present:
 - Praveen Sripad
 - Alan Leggitt
 - Dan Wakeman
-- Hari Bharadwaj(Paris-Not going, Canada-depends on US visa issues, no funding need if in Boston)
+- Hari Bharadwaj(Paris-Not going, Canada-depends on US visa issues, Boston(pref)-no funding need)
 - Martin Luessi (Paris before (pref) or after HBM, or around BIOMAG, no funding if in Boston)
 
 Topics
