@@ -26,6 +26,7 @@ Possible people present:
 - Dan Wakeman
 - Hari Bharadwaj
 - Martin Luessi (Paris before (pref) or after HBM, or around BIOMAG, no funding if in Boston)
+
 Topics
 ------
 
