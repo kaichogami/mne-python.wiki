@@ -5,7 +5,7 @@ Possible people present:
 
 - Alexandre Gramfort (Paris after HBM or after Biomag in Canada), No funding need if Paris
 - Parkkonen Lauri ???
-- Denis Engemann
+- Denis Engemann (Paris after HBM or after Biomag in Canada), if Paris, no funding needed
 - Eric Larson
 - Teon Brooks
 - Christian Brodbeck
