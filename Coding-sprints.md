@@ -17,7 +17,7 @@ Possible people present:
 - Marmaduke Woodman
 - Jacobo Diego Sitt
 - Christoph Dinh
-- Romain Trachel
+- Romain Trachel (Paris after HBM or after Biomag, funding needed)
 - Andrew Dykstra
 - Yousra Bekhti
 - Jürgen Dammers
