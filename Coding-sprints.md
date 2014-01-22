@@ -22,7 +22,7 @@ Possible people present:
 - Yousra Bekhti
 - Jürgen Dammers
 - Praveen Sripad
-- Alan Leggitt
+- Alan Leggitt (could possibly do before or after PyCon (April, Montreal). Otherwise I'd be happy to participate remotely)
 - Dan Wakeman
 - Hari Bharadwaj(Paris-Not going, Canada-depends on US visa issues, Boston(pref)-no funding need)
 - Martin Luessi (Paris before (pref) or after HBM, or around BIOMAG, no funding if in Boston)
