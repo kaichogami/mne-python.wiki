@@ -23,7 +23,7 @@ Possible people present:
 - Jürgen Dammers
 - Praveen Sripad
 - Alan Leggitt (could possibly do before or after PyCon (April, Montreal). Otherwise I'd be happy to participate remotely)
-- Dan Wakeman
+- Dan Wakeman (prefer BIOMAG (biomag is only every other year, could switch off with hbm in non-biomag years))
 - Hari Bharadwaj(Paris-Not going, Canada-depends on US visa issues, Boston(pref)-no funding need)
 - Martin Luessi (Paris before (pref) or after HBM, or around BIOMAG, no funding if in Boston)
 
