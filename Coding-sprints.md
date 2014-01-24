@@ -31,4 +31,4 @@ Topics
 ------
 
 - List your projects/plans here
-- Web-base visualization, quality controls, extend ANOVA statistics
+- Web-base visualization, quality controls, extend ANOVA statistics (Denis)
