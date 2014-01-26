@@ -13,7 +13,7 @@ Possible people present:
 - Mainak Jas (Paris around HBM preferred, not sure about funding)
 - Daniel Strohmeier
 - Matti Hamalainen
-- Tal Linzen
+- Tal Linzen (Not going to be in Europe around HBM but may be able come if this is in Boston, depending on when exactly)
 - Marmaduke Woodman
 - Jacobo Diego Sitt
 - Christoph Dinh
