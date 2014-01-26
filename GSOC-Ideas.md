@@ -51,3 +51,14 @@ TFR from Epochs and a nice interactive visualization tool to select a fraction
 of the TF plane, make topos, maybe change baseline mode etc. The function
 should support multitapers. Code should be compared to fieldtrip matlab code
 that is the reference implementation.
+
+## Refactor persistency for source time course (STC) data and related API
+
+Possible Mentor: Alex Gramfort, Eric Larson, Martin Luessi, Denis Engemann
+
+Currently, STC data are written to and read from designated `.stc` files. Having a `.fif` file representation would allow for a more flexible API. This would involve persistency support for multiple conditions, time-frequency source estimates and free orientation source estimates.
+
+https://github.com/mne-tools/mne-python/issues/1073
+
+
+
