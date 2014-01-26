@@ -40,3 +40,14 @@ Some relevant links :
 - https://github.com/neurospin/pypreprocess/tree/master/reporting
 
 For a more general approach see: http://neuralensemble.org/sumatra/
+
+## Refactor sensor space time-frequency analysis (support multitaper etc.)
+
+Possible Mentor: Alex Gramfort, Eric Larson, Denis Engemann, Martin Luessi
+
+Goal: Sensor space time-frequency analysis from Epochs is currently hard
+for new users. The goal would be to provide high levels functions to compute
+TFR from Epochs and a nice interactive visualization tool to select a fraction
+of the TF plane, make topos, maybe change baseline mode etc. The function
+should support multitapers. Code should be compared to fieldtrip matlab code
+that is the reference implementation.
