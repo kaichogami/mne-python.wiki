@@ -2,11 +2,11 @@
 
 ## Support deep structures in source spaces
 
-Possible Mentor: Alex Gramfort
+Possible Mentor: Alex Gramfort, Martin Luessi
 
 Possible Candidate: ???
 
-Goal: FreeSurfer provides segmentations of deep brain sructures (aseg volume segmentation). The goal of this project would be to have source spaces restricted to these structures and to combine them with surface based source spaces that MNE commonly uses.
+Goal: FreeSurfer provides segmentations of deep brain structures (aseg volume segmentation). The goal of this project would be to have source spaces restricted to these structures and to combine them with surface based source spaces that MNE commonly uses.
 
 ## Dipole fitting
 
@@ -40,20 +40,3 @@ Some relevant links :
 - https://github.com/neurospin/pypreprocess/tree/master/reporting
 
 For a more general approach see: http://neuralensemble.org/sumatra/
-
-## GLM + LME analysis for MEG data.
-
-Possible Mentor: Denis Engemann, Alex Gramfort
-
-Possible Candidate: ?
-
-Goal : Implement fMRI style statistical modelling of mixed effects including crossed random effects. 
-A GLM(E) for MEG would allow for creating flexible parametric mass-univariate models of observed MEG data.
-Besides a standard gaussian link-function, template functions for evoked and induced responses might be incorporated in such a model. On the other hand side, modelling crossed random effects allows to test interaction terms in commonly used so called 'repeated measures'-designs (e.g., randomized block designs). The new functionality, hence, could be used to generate first-level stats and / or to formulate sophisticated contrasts at the group level. For group analyses, it could be passed as stat_fun to our existing clustering permutation test.
-Finally, this also might implicate developing better tools for continuous single-trial regression and to complement existing t-tests for factorial designs.
-
-Some projects that would provide building blocks are:
-- NiPy, which recently added a mixed effects implementation: http://goo.gl/54Mb2
-- Patsy (formula parsing and creation of design matrices): http://patsy.readthedocs.org/en/latest/
-- Statsmodels (general resource): http://statsmodels.sourceforge.net/devel/index.html 
-- lme4 (R), (general reference): http://cran.r-project.org/web/packages/lme4/index.html
