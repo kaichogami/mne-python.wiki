@@ -18,7 +18,7 @@ Possible people present:
 - Jacobo Diego Sitt
 - Christoph Dinh
 - Romain Trachel (Paris after HBM or after Biomag, funding needed)
-- Andrew Dykstra
+- Andrew Dykstra (Paris after HBM or Boston/Halifax before Biomag, no funding needed if Paris or Boston)
 - Yousra Bekhti
 - Jürgen Dammers
 - Praveen Sripad
