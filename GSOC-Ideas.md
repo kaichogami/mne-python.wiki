@@ -60,5 +60,6 @@ Currently, STC data are written to and read from designated `.stc` files. Having
 
 https://github.com/mne-tools/mne-python/issues/1073
 
+https://github.com/mne-tools/mne-python/issues/1101#issuecomment-33475696
 
 
