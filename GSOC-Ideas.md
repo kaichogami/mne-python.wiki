@@ -38,6 +38,7 @@ Some relevant links :
 - https://github.com/vegardlarsen/MRI-viewer
 - http://jakevdp.github.io (recent blog posts)
 - https://github.com/neurospin/pypreprocess/tree/master/reporting
+- https://github.com/xtk
 
 For a more general approach see: http://neuralensemble.org/sumatra/
 
