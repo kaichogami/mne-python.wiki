@@ -8,7 +8,7 @@ Possible people present:
 - Denis Engemann (Paris after HBM or after Biomag in Canada), if Paris, no funding needed
 - Eric Larson (remotely only)
 - Teon Brooks (likely to be able to come to Boston)
-- Christian Brodbeck
+- Christian Brodbeck (probably not going to be in Europe but likely to be able to come to Boston)
 - Roman Goj
 - Mainak Jas (Paris around HBM preferred, funding needed)
 - Daniel Strohmeier
