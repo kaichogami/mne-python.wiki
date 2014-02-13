@@ -1,5 +1,7 @@
 **Important**: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
 
+MNE-Python is participating in GSOC 2014 under the  Python Software Foundation (PSF) umbrella. [Application Instructions](https://wiki.python.org/moin/SummerOfCode/2014).
+
 ## Support deep structures in source spaces
 
 Possible Mentor: Alex Gramfort, Martin Luessi
@@ -58,5 +60,4 @@ Moreover, currently, STC data are written to and read from designated `.stc` fil
 https://github.com/mne-tools/mne-python/issues/1073
 
 https://github.com/mne-tools/mne-python/issues/1101#issuecomment-33475696
-
 
