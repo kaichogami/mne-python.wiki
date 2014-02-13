@@ -42,9 +42,9 @@ Some relevant links :
 
 For a more general approach see: http://neuralensemble.org/sumatra/
 
-## Refactor sensor space time-frequency analysis (support multitaper etc.)
+## Refactor sensor space time-frequency analysis (support multitaper etc.) and source time course (STC) related API
 
-Possible Mentor: Alex Gramfort, Eric Larson, Denis Engemann, Martin Luessi
+Possible Mentor: Alex Gramfort, Eric Larson, Martin Luessi, Denis Engemann
 
 Goal: Sensor space time-frequency analysis from Epochs is currently hard
 for new users. The goal would be to provide high levels functions to compute
@@ -53,11 +53,7 @@ of the TF plane, make topos, maybe change baseline mode etc. The function
 should support multitapers. Code should be compared to fieldtrip matlab code
 that is the reference implementation.
 
-## Refactor persistency for source time course (STC) data and related API
-
-Possible Mentor: Alex Gramfort, Eric Larson, Martin Luessi, Denis Engemann
-
-Currently, STC data are written to and read from designated `.stc` files. Having a `.fif` file representation would allow for a more flexible API. This would involve persistency support for multiple conditions, time-frequency source estimates and free orientation source estimates.
+Moreover, currently, STC data are written to and read from designated `.stc` files. Having a `.fif` file representation would allow for a more flexible API. This would involve persistency support for multiple conditions, time-frequency source estimates and free orientation source estimates.
 
 https://github.com/mne-tools/mne-python/issues/1073
 
