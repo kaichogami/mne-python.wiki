@@ -23,7 +23,7 @@ computation and initialize the solver.
 
 ## Web access to MEG data (browsing, visualization towards analysis reports)
 
-Possible Mentor: Alex Gramfort, Eric Larson, Denis Engemann
+Possible Mentor: Denis Engemann, Alex Gramfort, Eric Larson
 
 Goal: Have a server side that gives you a web access to remote MEG data allowing
 basic visualization (see images in gallery of MNE-Python examples). It would
