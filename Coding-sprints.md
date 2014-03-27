@@ -29,6 +29,7 @@ People in Boston:
 - Dan Wakeman
 - Hari Bharadwaj
 - Sheraz Khan
+
 People remote:
 
 - Alan Leggitt
