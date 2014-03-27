@@ -28,7 +28,7 @@ People in Boston:
 - Tal Linzen (maybe)
 - Dan Wakeman
 - Hari Bharadwaj
-
+- Sheraz Khan
 People remote:
 
 - Alan Leggitt
