@@ -7,6 +7,8 @@ Homepage http://martinos.org/mne
 
 MNE python [[GSOC-ideas]]
 
+MNE python [[Paris-Saclay-Software-Project]]
+
 [[MNE python useful code snippets and gists]]
 
 [[How to make a release]]
