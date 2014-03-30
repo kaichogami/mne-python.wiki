@@ -4,7 +4,7 @@ Here is a list of possible projects
 
 ## Integrate MNE and OpenMEEG via its python binding
 
-Mentor: Alex Gramfort, Telecom ParisTech, http://alexandre.gramfort.net
+Mentor: A. Gramfort, Telecom ParisTech, http://alexandre.gramfort.net
 
 Goal: OpenMEEG (http://openmeeg.github.io) is a state-of-the art solver for forward modeling in the field of brain imaging with MEG/EEG. It solves numerically partial differential equations (PDE). It is written in C++ with Python bindings written in SWIG (https://github.com/openmeeg/openmeeg). The ambition of the project is to integrate OpenMEEG into MNE offering to MNE the ability to solve more forward problems (cortical mapping, intracranial recordings, etc.). Some software tasks that shall be completed:
 
