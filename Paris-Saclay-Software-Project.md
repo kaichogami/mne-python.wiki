@@ -12,7 +12,7 @@ Goal: OpenMEEG (http://openmeeg.github.io) is a state-of-the art solver for forw
 - Write example scripts for OpenMEEG that automatically generate web pages as for MNE (http://martinos.org/mne/stable/auto_examples/index.html)
 - Understand how MNE encodes info about sensors (location, orientation, integration points etc.) and allow OpenMEEG to be used.
 
-### Skills on interest
+#### Skills on interest
 
 - experience of Python
 - experience with C++
