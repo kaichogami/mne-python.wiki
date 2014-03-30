@@ -25,7 +25,7 @@ Goal: OpenMEEG (http://openmeeg.github.io) is a state-of-the art solver for forw
 
 ## Add support for Dipole fitting
 
-Mentor: A. Gramfort
+Mentor: A. Gramfort, Telecom ParisTech, http://alexandre.gramfort.net
 
 Goal: MNE-Python has now native support for forward modeling. This allows
 dipole modeling with pure Python code exploiting the optimize module
