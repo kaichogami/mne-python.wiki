@@ -16,7 +16,7 @@ People present:
 - Romain Trachel (funding needed)
 - Andrew Dykstra
 - Jürgen Dammers
-- Marmaduke Woodman (maybe, funding?)
+- Marmaduke Woodman
 - Christoph Dinh (maybe)
 - Martin Luessi (funding?)
 
@@ -41,3 +41,5 @@ Topics
 - MNE html reports, quality controls, extend ANOVA statistics (Denis)
 - clean time-frequency API
 - List your projects/plans here
+
+- sEEG, TVB (Marmaduke)
