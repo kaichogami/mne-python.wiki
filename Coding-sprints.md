@@ -38,8 +38,8 @@ People remote:
 Topics
 ------
 
-- MNE html reports, quality controls, extend ANOVA statistics (Denis)
 - clean time-frequency API
+- documentation and tutorials
 - List your projects/plans here
 
 - sEEG, TVB (Marmaduke)
