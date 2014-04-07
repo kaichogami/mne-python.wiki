@@ -14,7 +14,7 @@ People present:
 - Daniel Strohmeier (funding needed)
 - Jacobo Diego Sitt
 - Romain Trachel (funding needed)
-- Andrew Dykstra
+- Andrew Dykstra (hopefully, funding needed)
 - Jürgen Dammers
 - Marmaduke Woodman
 - Christoph Dinh (maybe)
