@@ -1,7 +1,7 @@
 2014 Sprint
 ===========
 
-Date: June 13 to june 18 (included)
+Date: June 13 to June 18 (included)
 
 Location: Telecom ParisTech (maybe Boston too)
 
@@ -19,6 +19,7 @@ People present:
 - Marmaduke Woodman
 - Christoph Dinh (maybe)
 - Martin Luessi (funding?)
+- Praveen Sripad (funding needed)
 
 People in Boston:
 
@@ -38,8 +39,8 @@ People remote:
 Topics
 ------
 
-- clean time-frequency API
-- documentation and tutorials
+- Clean time-frequency API
+- Documentation and tutorials
 - List your projects/plans here
 
 - sEEG, TVB (Marmaduke)
