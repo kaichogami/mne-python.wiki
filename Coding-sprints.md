@@ -20,6 +20,7 @@ People present:
 - Christoph Dinh (maybe)
 - Martin Luessi (funding?)
 - Praveen Sripad (funding needed)
+- Martin Billinger (maybe, funding needed)
 
 People in Boston:
 
@@ -44,3 +45,5 @@ Topics
 - List your projects/plans here
 
 - sEEG, TVB (Marmaduke)
+
+- MVAR connectivity (see https://github.com/mne-tools/mne-python/issues/1187)
