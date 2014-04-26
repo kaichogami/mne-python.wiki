@@ -43,7 +43,7 @@ Topics
 - Clean time-frequency API
 - Documentation and tutorials
 - List your projects/plans here
-
+- improve EEG functionality
 - sEEG, TVB (Marmaduke)
 
 - MVAR connectivity (see https://github.com/mne-tools/mne-python/issues/1187)
