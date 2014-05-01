@@ -53,3 +53,4 @@ Anything is the open issues : https://github.com/mne-tools/mne-python/issues?sta
 - dataset download for BCI data
 - grand ave function
 - warning when fif name is non standard
+- fif files for stcs...
