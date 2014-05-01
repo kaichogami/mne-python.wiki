@@ -3,47 +3,53 @@
 
 Date: June 13 to June 18 (included)
 
-Location: Telecom ParisTech (maybe Boston too)
+Location: Telecom ParisTech + La Paillasse hacker place during WE
 
 People present:
 
 - Alexandre Gramfort
 - Denis Engemann
-- Parkkonen Lauri (maybe)
-- Mainak Jas (funding needed)
-- Daniel Strohmeier (funding needed)
+- Mainak Jas
 - Jacobo Diego Sitt
-- Romain Trachel (funding needed)
-- Andrew Dykstra (hopefully, funding needed)
+- Andrew Dykstra
 - Jürgen Dammers
 - Marmaduke Woodman
-- Christoph Dinh (maybe)
-- Martin Luessi (funding?)
-- Praveen Sripad (funding needed)
-- Martin Billinger (maybe, funding needed)
-
-People in Boston:
-
-- Teon Brooks (maybe)
-- Christian Brodbeck (maybe)
-- Matti Hamalainen
-- Tal Linzen (maybe)
-- Dan Wakeman
-- Hari Bharadwaj
-- Sheraz Khan
+- Christoph Dinh
+- Martin Luessi
+- Praveen Sripad
+- Martin Billinger
+- Cyrille Rossant
+- Fede Raimondo
+- Roman Goj
+- Guillaume Dumas
 
 People remote:
 
+- Daniel Strohmeier
+- Teon Brooks
+- Christian Brodbeck
+- Matti Hamalainen
+- Tal Linzen
+- Dan Wakeman
+- Hari Bharadwaj
+- Sheraz Khan
 - Alan Leggitt
 - Eric Larson
 
 Topics
 ------
 
+Anything is the open issues : https://github.com/mne-tools/mne-python/issues?state=open
+
 - Clean time-frequency API
 - Documentation and tutorials
-- List your projects/plans here
 - improve EEG functionality
 - sEEG, TVB (Marmaduke)
-
 - MVAR connectivity (see https://github.com/mne-tools/mne-python/issues/1187)
+- Better EEG support with default layouts + laplacian
+- simplify examples (separate easy than advanced)
+- doc/manual refactoring
+- new io module
+- dataset download for BCI data
+- grand ave function
+- warning when fif name is non standard
