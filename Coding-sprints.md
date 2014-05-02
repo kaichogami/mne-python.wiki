@@ -33,7 +33,7 @@ People remote:
 - Dan Wakeman
 - Hari Bharadwaj
 - Sheraz Khan
-- Alan Leggitt
+- Alan Leggitt (San Francisco)
 - Eric Larson
 
 Topics
