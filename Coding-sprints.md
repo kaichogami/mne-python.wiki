@@ -55,3 +55,4 @@ Anything is the open issues : https://github.com/mne-tools/mne-python/issues?sta
 - warning when fif name is non standard
 - fif files for stcs...
 - Cross frequency coupling, for both spontaneous and event related activity.
+- visualization: 3D brain (mesh), 2D plots with Vispy
