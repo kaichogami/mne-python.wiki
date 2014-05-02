@@ -56,4 +56,4 @@ Anything is the open issues : https://github.com/mne-tools/mne-python/issues?sta
 - fif files for stcs...
 - Cross frequency coupling, for both spontaneous and event related activity.
 - visualization: 3D brain (mesh), 2D plots with Vispy
-- Support for spplitting raw files if > 2GB
+- Support for splitting raw files if > 2GB
