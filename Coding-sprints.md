@@ -9,6 +9,10 @@ Location: Telecom ParisTech + La Paillasse hacker place during WE
 Address of Telecom ParisTech
 46 Rue Barrault, 75013 Paris, France
 Closest metro: Corvisart, Place d'Italie
+
+Address of La Paillasse
+Rue Saint-Denis 226, 75002
+Closest Metro: Strasbourg-Saint-Denis
 ```
 
 we'll be in:
