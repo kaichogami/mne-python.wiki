@@ -12,8 +12,10 @@ Closest metro: Corvisart, Place d'Italie
 ```
 
 we'll be in:
+```
 Room G4 on June 13, 17 and 18
 Room G5 on June 16
+```
 
 and again at http://www.lapaillasse.org/ during the week-end.
 
