@@ -5,6 +5,16 @@ Date: June 13 to June 18 (included)
 
 Location: Telecom ParisTech + La Paillasse hacker place during WE
 
+Address of Telecom ParisTech
+46 Rue Barrault, 75013 Paris, France
+Closest metro: Corvisart, Place d'Italie
+
+we'll be in:
+Room G4 on June 13, 17 and 18
+Room G5 on June 16
+
+and again at http://www.lapaillasse.org/ during the week-end.
+
 People present:
 
 - Alexandre Gramfort
