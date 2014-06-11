@@ -66,7 +66,7 @@ Anything is the open issues : https://github.com/mne-tools/mne-python/issues?sta
 - Better EEG support with default layouts + laplacian
 - simplify examples (separate easy than advanced)
 - doc/manual refactoring
-- new io module
+- new io module (moved evoked + channels to mne namespace)
 - dataset download for BCI data
 - grand ave function
 - warning when fif name is non standard
