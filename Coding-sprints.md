@@ -57,6 +57,7 @@ Topics
 ------
 
 Anything is the open issues : https://github.com/mne-tools/mne-python/issues?state=open
+(filter issues by the `mne sprint` tag to access the relevant topics)
 
 - Clean time-frequency API
 - Documentation and tutorials
