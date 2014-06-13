@@ -57,7 +57,6 @@ Topics
 ------
 
 Anything is the open issues : https://github.com/mne-tools/mne-python/issues?state=open
-(filter issues by the `mne sprint` tag to access the relevant topics)
 
 - Clean time-frequency API
 - Documentation and tutorials
@@ -70,7 +69,6 @@ Anything is the open issues : https://github.com/mne-tools/mne-python/issues?sta
 - new io module (moved evoked + channels to mne namespace)
 - dataset download for BCI data
 - grand ave function
-- warning when fif name is non standard
 - fif files for stcs...
 - Cross frequency coupling, for both spontaneous and event related activity.
 - visualization: 3D brain (mesh), 2D plots with Vispy
