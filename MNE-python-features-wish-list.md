@@ -1,5 +1,3 @@
 - noise covariance automatic regularization using sklearn.covariance.ledoit_wolf
 - add deep structure to source space using freesurfer aseg volume segmentation
 - multivariate functional connectivity measures such as partial directed coherence
-- support IO with more file formats (eg. CTF data)
-- native forward solution calculation
