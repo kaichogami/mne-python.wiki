@@ -23,7 +23,7 @@
 
   * remove all deprecated features from dev that are to be removed in the next version.
 
-# ### MNE-Python as Anaconda python environment
+**MNE-Python as Anaconda python environment**
 
   * download & extract <architecture>-mne-<version>-npXpyY.tar.bz2 from https://binstar.org/uw-ilabs/mne 
 
