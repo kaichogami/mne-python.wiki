@@ -25,13 +25,13 @@
 
 **MNE-Python as Anaconda python environment**
 
-  * download & extract <architecture>-mne-<version>-npXpyY.tar.bz2 from https://binstar.org/uw-ilabs/mne 
+  * download & extract `<architecture>-mne-<version>-npXpyY.tar.bz2` from https://binstar.org/uw-ilabs/mne 
 
-  * update conda-recipe meta.yaml file in <architecture>-mne-<version>-npXpyY/info/recipe meta.yaml file 
+  * update conda-recipe `meta.yaml` file in `<architecture>-mne-<version>-npXpyY/info/recipe`
 
-  * in the meta.yaml update package:version, source:fn, source:url, & source:md5 to match current release version in PyPI index for mne-python.
+  * in the `meta.yaml` update `package:version`, `source:fn`, `source:url`, & `source:md5` to match current release version in PyPI index for mne-python.
 
-  * within an existing Anaconda environment run conda-build <architecture>-mne-<version>-npXpyY.tar.bz2/info/recipe to create self contained conda-package
+  * within an existing Anaconda environment run `conda-build <architecture>-mne-<version>-npXpyY.tar.bz2/info/recipe` to create self contained conda-package
 
   * conda-build will create and test a self contained Anaconda python environment as per the specification in the recipe meta.yaml file
 
