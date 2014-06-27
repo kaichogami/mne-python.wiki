@@ -22,3 +22,21 @@
   * hide the old version on the PyPi website
 
   * remove all deprecated features from dev that are to be removed in the next version.
+
+# MNE-Python as Anaconda python environment
+
+  * download & extract <architecture>-mne-<version>-npXpyY.tar.bz2 from https://binstar.org/uw-ilabs/mne 
+
+  * update conda-recipe meta.yaml file in <architecture>-mne-<version>-npXpyY/info/recipe meta.yaml file 
+
+  * in the meta.yaml update package:version, source:fn, source:url, & source:md5 to match current release version in PyPI index for mne-python.
+
+  * within an existing Anaconda environment run conda-build <architecture>-mne-<version>-npXpyY.tar.bz2/info/recipe to create self contained conda-package
+
+  * conda-build will create and test a self contained Anaconda python environment as per the specification in the recipe meta.yaml file
+
+  * the resulting archive file will be written to the conda-bld/<architecture> directory in local Anaconda tree.
+
+  * note that the build process must be done for each platform i.e., linux and OSx separately
+
+  * upload resulting package-archives to binstar.org
