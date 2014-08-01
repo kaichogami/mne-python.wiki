@@ -40,3 +40,15 @@
   * note that the build process must be done for each platform i.e., linux and OSx separately
 
   * upload resulting package-archives to binstar.org
+
+**Debian packaging**
+
+git clone ssh://git.debian.org/git/debian-med/python-mne.git
+
+# make sure your ssh key + ssh config is configured
+
+cd python-mne
+uscan --verbose --force-download
+git import-orig --pristine-tar ../mne-python_XXX.orig.tar.gz
+dch -i  # update changelog + eventually copyright is need files added
+git push
