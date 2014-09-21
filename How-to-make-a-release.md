@@ -49,6 +49,7 @@ cd python-mne
 uscan --verbose --force-download
 git import-orig --pristine-tar ../mne-python_XXX.orig.tar.gz
 dch -i  # update changelog + eventually copyright is need files added
+lintian -i python-mne*.changes
 cme fix dpkg-copyright  # to check formatting of copyright file
 git-buildpackage --git-verbose --git-ignore-new -uc -us --git-tag
 git push
