@@ -6,13 +6,13 @@ MNE-Python is planning to participate in the GSOC 2015 under the  Python Softwar
 
 Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL)
 
-Last season we developed the [MNE-Report tool](http://martinos.org/mne/stable/mne_report_tutorial.html) with [Mainak Jas](https://github.com/mainakjas). The MNE-Report constitutes a self contained easy to deploy HTML-report which ships with images stored in binary format and includes the requisite javascript to display navigation and other dynamic elements in the absence of any internet connection. It can be created automatically from parsing a data path or from a script.
+Last season, we developed the [MNE-Report tool](http://martinos.org/mne/stable/mne_report_tutorial.html) with [Mainak Jas](https://github.com/mainakjas). The MNE-Report constitutes a self contained easy to deploy HTML-report which ships with images stored in binary format and includes the requisite javascript to display navigation and other dynamic elements in the absence of any internet connection. It can be created automatically from parsing a data path or from a script.
 
 Goal: Improve data visualization and IO capacities. 
 
 This includes writing an API for producing advanced data visualization based libraries as [d3js](http://d3js.org/), [mpld3](http://mpld3.github.io/), and [bokeh](https://github.com/ContinuumIO/Bokeh https://github.com/rossant/galry). This API should then be used to produce interactive graphs by default, e.g. allow interactive explorations of channels or data segments.
 
-Second, IO capcities should be improved. For maximum re-use of the images exporting options to images and PDF or as entire zip directory should be developped and implemented. A FIFF or HDF5 based persistency should be developped that makes it more easy to reload an existing report and edit from an Python API, e.g. add images and sections.
+Second, IO capabilities should be improved. For maximum re-use of the images, exporting options to images and PDF or as entire zip directory should be developped and implemented. A FIFF or HDF5 based persistency should be developped that makes it more easy to reload an existing report and edit from an Python API, e.g. add images and sections.
 
 # Improve interactive data exploration from the command line.
 
