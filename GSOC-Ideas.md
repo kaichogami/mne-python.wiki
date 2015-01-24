@@ -16,7 +16,7 @@ Second, IO capcities should be improved. For maximum re-use of the images export
 
 # Improve interactive data exploration from the command line.
 
-Possible Mentor: Denis Engemann, Alex Gramfort, Eric Larson
+Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL)
 
 This gsoc project targets data browsing capacities in the command line context. The goal would be to entirely replace the exisiting epochs.plot method by a flexible browsing tool that can used to
 
