@@ -4,9 +4,9 @@ MNE-Python is planning to participate in the GSOC 2015 under the  Python Softwar
 
 # Improve web access to MEG data (browsing, visualization towards analysis reports)
 
-Possible Mentor: Denis Engemann, Alex Gramfort, Eric Larson
+Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL)
 
-Last season we developped the [MNE-Report tool](http://martinos.org/mne/stable/mne_report_tutorial.html) with Mainak Jas. The MNE-Report constitutes a self contained easy to deploy HTML-report which ships with images stored in binary format and includes the requisite javascript to display navigation and other dynamic elements in the absence of any internet connection. It can be created automatically from parsing a data path or from a script.
+Last season we developed the [MNE-Report tool](http://martinos.org/mne/stable/mne_report_tutorial.html) with [Mainak Jas](https://github.com/mainakjas). The MNE-Report constitutes a self contained easy to deploy HTML-report which ships with images stored in binary format and includes the requisite javascript to display navigation and other dynamic elements in the absence of any internet connection. It can be created automatically from parsing a data path or from a script.
 
 Goal: Improve data visualization and IO capacities. 
 
