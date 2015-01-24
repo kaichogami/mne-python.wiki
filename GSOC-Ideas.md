@@ -14,5 +14,14 @@ This includes writing an API for producing advanced data visualization based lib
 
 Second, IO capcities should be improved. For maximum re-use of the images exporting options to images and PDF or as entire zip directory should be developped and implemented. A FIFF or HDF5 based persistency should be developped that makes it more easy to reload an existing report and edit from an Python API, e.g. add images and sections.
 
+# Improve interactive data exploration from the command line.
 
- 
+Possible Mentor: Denis Engemann, Alex Gramfort, Eric Larson
+
+This gsoc project targets data browsing capacities in the command line context. The goal would be to entirely replace the exisiting epochs.plot method by a flexible browsing tool that can used to
+
+- select channels, time segments for averaging
+- define artifacts
+- flexibly toggle between browsing and viewing options, e.g. all channels epoch-wise, single channel across epochs, average view
+- link signal and topographic views
+- explore independent components resulting from solution ICA
