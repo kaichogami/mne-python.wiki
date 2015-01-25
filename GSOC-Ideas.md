@@ -39,6 +39,7 @@ Possible mentors: [Eric Larson](https://github.com/Eric89GXL), [Alex Gramfort](h
 We could contact the authors of the paper mentioned in that article, or the one mentioned in the comments section, to work with us.
 
 [2] https://www.kaggle.com/c/decoding-the-human-brain
+
 [3] https://github.com/mne-tools/mne-python/pull/1629
 
 ## Expand real-time capabilities in MNE-Python
