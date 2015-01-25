@@ -2,7 +2,7 @@
 
 MNE-Python is planning to participate in the GSOC 2015 under the  Python Software Foundation (PSF) umbrella. Here is our list of potential projects.
 
-# Improve web access to MEG/EEG data (browsing, visualization towards analysis reports)
+## Improve web access to MEG/EEG data (browsing, visualization towards analysis reports)
 
 Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL)
 
@@ -14,7 +14,7 @@ This includes writing an API for producing advanced data visualization based lib
 
 Second, IO capabilities should be improved. For maximum re-use of the images, exporting options to images and PDF or as entire zip directory should be developed and implemented. A FIFF or HDF5 based persistency should be developed that makes it more easy to reload an existing report and edit from an Python API, e.g. add images and sections.
 
-# Improve interactive data exploration and visualization.
+## Improve interactive data exploration and visualization.
 
 Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL)
 
@@ -26,7 +26,7 @@ This GSOC project aims to improve interactive data exploration and visualization
 - Link TFR topographic to TFR topo views i.e. be able to select time frequency windows in TFR image to see the averaged topo
 - Interactive selection of independent components resulting from solution ICA
 
-# Improve multivariate stats and machine learning support
+## Improve multivariate stats and machine learning support
 
 Possible mentors: [Eric Larson](https://github.com/Eric89GXL), [Alex Gramfort](https://github.com/agramfort)
 
@@ -41,7 +41,7 @@ We could contact the authors of the paper mentioned in that article, or the one 
 [2] https://www.kaggle.com/c/decoding-the-human-brain
 [3] https://github.com/mne-tools/mne-python/pull/1629
 
-# Expand real-time capabilities in MNE-Python
+## Expand real-time capabilities in MNE-Python
 
 Possible mentors: [Mainak Jas](https://github.com/mainakjas)
 
