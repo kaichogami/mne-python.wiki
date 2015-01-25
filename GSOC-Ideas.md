@@ -50,5 +50,5 @@ This will build upon [work done in GSoC 2013](https://github.com/mne-tools/mne-p
 - Add real-time support for visualization functions. E.g., real-time updates to [topoplots](http://martinos.org/mne/stable/auto_examples/plot_topo_compare_conditions.html#example-plot-topo-compare-conditions-py)
 - optimize code for real-time. See e.g., [this PR](https://github.com/mne-tools/mne-python/pull/1496). This will also have benefits in terms of reducing overall testing time. 
 - Filtering in real-time. This will possibly need an `RtRaw` object similar to `RtEpochs`.
-- Implement iterators for real-time processing
+- Implement iterators for real-time processing.
 - Currently, the real-time support is offered via MNE-CPP, FieldTrip buffer or MockRtClient. Many parts of the code can be refactored to reduce redundancy and the API standardized across these different clients.
