@@ -12,7 +12,7 @@ Goal: Improve data visualization and IO capacities.
 
 This includes writing an API for producing advanced data visualization based libraries as [d3js](http://d3js.org/), [mpld3](http://mpld3.github.io/), and [bokeh](https://github.com/ContinuumIO/Bokeh https://github.com/rossant/galry). This API should then be used to produce interactive graphs by default, e.g. allow interactive explorations of channels or data segments.
 
-Second, IO capabilities should be improved. For maximum re-use of the images, exporting options to images and PDF or as entire zip directory should be developped and implemented. A FIFF or HDF5 based persistency should be developped that makes it more easy to reload an existing report and edit from an Python API, e.g. add images and sections.
+Second, IO capabilities should be improved. For maximum re-use of the images, exporting options to images and PDF or as entire zip directory should be developed and implemented. A FIFF or HDF5 based persistency should be developed that makes it more easy to reload an existing report and edit from an Python API, e.g. add images and sections.
 
 # Improve interactive data exploration and visualization.
 
@@ -40,3 +40,15 @@ We could contact the authors of the paper mentioned in that article, or the one 
 
 [2] https://www.kaggle.com/c/decoding-the-human-brain
 [3] https://github.com/mne-tools/mne-python/pull/1629
+
+# Expand real-time capabilities in MNE-Python
+
+Possible mentors: [Mainak Jas](https://github.com/mainakjas)
+
+This will build upon [work done in GSoC 2013](https://github.com/mne-tools/mne-python/pull/615/files).
+
+- Add real-time support for visualization functions. E.g., real-time updates to [topoplots](http://martinos.org/mne/stable/auto_examples/plot_topo_compare_conditions.html#example-plot-topo-compare-conditions-py)
+- optimize code for real-time. See e.g., [this PR](https://github.com/mne-tools/mne-python/pull/1496). This will also have benefits in terms of reducing overall testing time. 
+- Filtering in real-time. This will possibly need an `RtRaw` object similar to `RtEpochs`.
+- Implement iterators for real-time processing
+- Currently, the real-time support is offered via MNE-CPP, FieldTrip buffer or MockRtClient. Many parts of the code can be refactored to reduce redundancy and the API standardized across these different clients.
