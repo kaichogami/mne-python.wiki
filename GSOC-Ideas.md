@@ -25,3 +25,13 @@ This gsoc project targets data browsing capacities in the command line context. 
 - flexibly toggle between browsing and viewing options, e.g. all channels epoch-wise, single channel across epochs, average view
 - link signal and topographic views
 - explore independent components resulting from solution ICA
+
+# Get the stats right for machine learning
+
+Possible mentor: [Eric Larson](https://github.com/Eric89GXL)
+
+It can be difficult to get stats right for machine learning techniques, it would be nice if we could do it:
+
+http://blogs.discovermagazine.com/neuroskeptic/2015/01/18/machine-learning-exceeding-chance-by-chance
+
+We could contact the authors of the paper mentioned in that article, or the one mentioned in the comments section, to work with us.
