@@ -50,6 +50,8 @@ We could contact the authors of the paper mentioned in that article, or the one 
 
 ## Expand real-time capabilities in MNE-Python
 
+Difficulty: Hard
+
 Possible mentors: [Mainak Jas](https://github.com/mainakjas)
 
 This will build upon [work done in GSoC 2013](https://github.com/mne-tools/mne-python/pull/615/files).
