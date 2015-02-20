@@ -4,6 +4,8 @@ MNE-Python is planning to participate in the GSOC 2015 under the  Python Softwar
 
 ## Improve web access to MEG/EEG data (browsing, visualization towards analysis reports)
 
+Difficulty: Easy
+
 Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL)
 
 Last season, we developed the [MNE-Report tool](http://martinos.org/mne/stable/mne_report_tutorial.html) with [Mainak Jas](https://github.com/mainakjas). The MNE-Report constitutes a self contained easy to deploy HTML-report which ships with images stored in binary format and includes the requisite javascript to display navigation and other dynamic elements in the absence of any internet connection. It can be created automatically from parsing a data path or from a script.
@@ -16,6 +18,8 @@ Second, IO capabilities should be improved. For maximum re-use of the images, ex
 
 ## Improve interactive data exploration and visualization.
 
+Difficulty: Easy
+
 Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL)
 
 This GSOC project aims to improve interactive data exploration and visualization.
@@ -27,6 +31,8 @@ This GSOC project aims to improve interactive data exploration and visualization
 - Interactive selection of independent components resulting from solution ICA
 
 ## Improve multivariate stats and machine learning support
+
+Difficulty: Medium
 
 Possible mentors: [Eric Larson](https://github.com/Eric89GXL), [Alex Gramfort](https://github.com/agramfort)
 
