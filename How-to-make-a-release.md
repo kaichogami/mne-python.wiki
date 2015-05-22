@@ -21,7 +21,7 @@
 
   * upload to PyPi with ``python setup.py sdist register upload``
   
-  * hide the old version on the PyPi website
+  * ~~hide the old version on the PyPi website~~ (This happens automatically)
 
   * remove all deprecated features from dev that are to be removed in the next version.
 
