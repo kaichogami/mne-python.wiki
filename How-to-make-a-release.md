@@ -11,7 +11,7 @@
 
       * Change the version number in ``mne/__init__.py``
 
-  * check on python 2.6, 2.7
+  * ~~check on python 2.6, 2.7~~ (Travis does this for us now)
 
   * then ``python setup.py sdist`` will create a .tar.gz in the dist/ directory.
 
