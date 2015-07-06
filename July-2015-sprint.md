@@ -9,4 +9,4 @@ People present and tasks
 =========================
 
 * Alex Gramfort: reviewing, merging and work on doc reorganization
-* 
+* Denis Engemann: HCP access (#2116), reviewing, merging and work on doc reorganization
