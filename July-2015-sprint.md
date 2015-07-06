@@ -1,0 +1,12 @@
+Practical information
+======================
+
+* Where and how: https://github.com/mne-tools/mne-python/wiki/NeuroCoding-2015
+
+* The set of issues that we'd like tackled): https://github.com/mne-tools/mne-python/issues?q=is%3Aopen+is%3Aissue+label%3A%22mne+sprint%22
+
+People present and tasks
+=========================
+
+* Alex Gramfort: reviewing, merging and work on doc reorganization
+* 
