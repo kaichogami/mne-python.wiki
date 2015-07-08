@@ -15,3 +15,4 @@ People present and tasks
 * Mark Wronkiewicz: SSS Maxwell filter and add ons, develop evaluations for source localization
 * Chris Holdgraf (1/2 remotely 1/2 present): Documentation, tutorials, examples. Maybe some circ stats
 * Jaakko Leppakangas: Visualization (GSOC).
+* Jona Sassenhagen: rERPs
