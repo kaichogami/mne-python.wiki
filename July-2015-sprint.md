@@ -12,3 +12,4 @@ People present and tasks
 * Denis Engemann: HCP access (#2116), reviewing, merging and work on doc reorganization
 * Marijn van Vliet: write tutorials, work on docs
 * Eric Larson (remotely): BEM computation, doc reorganization
+* Mark Wronkiewicz: SSS and it's add ons, develop evaluations for source localization
