@@ -16,4 +16,4 @@ People present and tasks
 * Chris Holdgraf (1/2 remotely 1/2 present): Documentation, tutorials, examples. Maybe some circ stats
 * Jaakko Leppakangas: Visualization (GSOC).
 * Jona Sassenhagen: rERPs
-* Romain Trachel: Decoding and interpretation of linear models (Haufe et al., 2014, NeuroImage)
+* Romain Trachel: Decoding and interpretation of linear models (Haufe et al., 2014)
