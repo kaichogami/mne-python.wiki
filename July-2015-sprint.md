@@ -12,7 +12,7 @@ People present and tasks
 * Denis Engemann: HCP access (#2116), interhemispheric neighbors, reviewing, merging and work on doc reorganization
 * Marijn van Vliet: write tutorials, work on docs
 * Eric Larson (remotely): BEM computation, doc reorganization
-* Mark Wronkiewicz: SSS Maxwell filter docs/cleanup/planning, help with docs (#1495)
+* Mark Wronkiewicz: SSS Maxwell filter docs/cleanup/examples/planning, help with docs (#1495)
 * Chris Holdgraf (1/2 remotely 1/2 present): Documentation, tutorials, examples. Maybe some circ stats
 * Jaakko Leppakangas: Visualization (GSOC).
 * Jona Sassenhagen: rERPs
