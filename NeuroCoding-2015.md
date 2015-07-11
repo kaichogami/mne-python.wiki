@@ -1,7 +1,9 @@
 2015 Sprint
 ===========
 
-Date: July 13 to July 17 (included) 
+Date: July 13 to July 17 (included)
+
+We start at 9am on monday.
 
 Locations:
 
