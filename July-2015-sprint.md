@@ -18,3 +18,4 @@ People present and tasks
 * Jona Sassenhagen: rERPs
 * Romain Trachel: Decoding and interpretation of linear models (Haufe et al., 2014)
 * Mainak Jas: Fixing mne-report bugs, reviewing code, docs
+* Jean-Rémi King: Decoding & Generalization Across Time classes
