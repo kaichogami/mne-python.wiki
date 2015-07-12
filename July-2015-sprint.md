@@ -17,3 +17,4 @@ People present and tasks
 * Jaakko Leppakangas: Visualization (GSOC).
 * Jona Sassenhagen: rERPs
 * Romain Trachel: Decoding and interpretation of linear models (Haufe et al., 2014)
+* Mainak Jas: Fixing mne-report bugs, reviewing code, docs
