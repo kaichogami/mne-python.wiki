@@ -3,6 +3,8 @@
 
   * Fix Milestone issues
 
+  * Change "Current" to "vX.XX" in ``whats_new.py``
+
   * Compile documentation, make sure all examples compile.
 
   * Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
