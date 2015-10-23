@@ -1,9 +1,12 @@
-  * Write the changelog (doc/whats_new.rst). Commit counts can be generated using
-       ``git log <last_release_commit_hash>.. | git shortlog -s -n``
-
   * Fix Milestone issues
 
-  * Change "Current" to "vX.XX" in ``whats_new.py``
+  * Write the changelog (doc/whats_new.rst):
+
+    1. Add "Authors" section. Commit counts can be generated using:
+
+         ``git log <last_release_commit_hash>.. | git shortlog -s -n``
+
+    2. Change "Current" to "vX.XX".
 
   * Compile documentation, make sure all examples compile.
 
