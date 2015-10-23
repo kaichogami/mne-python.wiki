@@ -12,7 +12,7 @@
 
   * Use the GitHub feature "Releases" to make a new release, e.g. v0.10. Use v0.10 for all fields (version number, name, description), otherwise they get auto-populated with annoying things.
 
-  * This will cause Zenodo to auto-detect a new release. Update the badge in the README.
+  * ~~This will cause Zenodo to auto-detect a new release. Update the badge in the README.~~ (Zenodo has a static link to latest release now)
 
   * Create a new branch maint/X.X eg. maint/0.6. Next step for both branches separately (once with -git, once without)
 
