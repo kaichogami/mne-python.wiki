@@ -34,6 +34,8 @@
 
   * email listserv
 
+  * close milestone on GitHub
+
 **MNE-Python as Anaconda python environment**
 
   * download & extract `<architecture>-mne-<version>-npXpyY.tar.bz2` from https://binstar.org/uw-ilabs/mne 
