@@ -17,4 +17,4 @@ Goal: Implement a flexible IO for popular software packages.
 
 Here, one challenge is to deal with the flexibility of these software packages. Fieldtrip for example does not
 impose a certain format on the data it reads and writes. What can be found in a Fieldtrip file can be very diverse with regard to underlying formats and processing stages.
-In other words, a good amount of testing is required to write an IO that supports most use cases and allows users to move certain aspects of their data analysis to MNE.
+In other words, a good amount of testing is required to write an IO that supports most use cases and allows users to move certain aspects of their data analysis to MNE and vice versa.
