@@ -25,7 +25,7 @@ Difficulty: medium to difficult
 
 Possible Mentors: [Mainak Jas](https://github.com/jasmainak), [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort)
 
-We added the `decoding` module in GSoC 2013. It has received a stead stream of contributions since then, including a CSP module which [won a Kaggle contest](http://blog.kaggle.com/2015/08/12/july-2015-scripts-of-the-week/). Now, it's time for some maintenance efforts.
+We added the `decoding` module in GSoC 2013. It has received a steady stream of contributions since then, including a CSP module which [won a Kaggle contest](http://blog.kaggle.com/2015/08/12/july-2015-scripts-of-the-week/). Now, it's time for some maintenance efforts.
 
 **Goal:** Implement consistent API across objects in the decoding module. 
 
