@@ -12,9 +12,23 @@ We recently added an IO for reading [EEGLAB](http://sccn.ucsd.edu/eeglab/) sessi
 to assemble arbitrary workflows between software packages we would like to do the same for [FieldTrip](http://www.fieldtriptoolbox.org/)
 and [BrainStorm](http://neuroimage.usc.edu/brainstorm/).
 
-Goal: Implement a flexible IO for popular software packages.
+**Goal:** Implement a flexible IO for popular software packages.
 
 
 Here, one challenge is to deal with the flexibility of these software packages. Fieldtrip for example does not
 impose a certain format on the data it reads and writes. What can be found in a Fieldtrip file can be very diverse with regard to underlying formats and processing stages.
 In other words, a good amount of testing is required to write an IO that supports most use cases and allows users to move certain aspects of their data analysis to MNE and vice versa.
+
+## Improve the decoding module
+
+Difficulty: medium to difficult
+
+Possible Mentors: [Mainak Jas](https://github.com/jasmainak), [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort)
+
+We added the `decoding` module in GSoC 2013. It has received a stead stream of contributions since then, including a CSP module which [won a Kaggle contest](http://blog.kaggle.com/2015/08/12/july-2015-scripts-of-the-week/). Now, it's time for some maintenance efforts.
+
+**Goal:** Implement consistent API across objects in the decoding module. 
+
+Ensure that the objects follow the [scikit-learn API](http://scikit-learn.org/stable/developers/contributing.html#apis-of-scikit-learn-objects) with a `fit` and `transform` method, and work flawlessly with cross-validation and grid-search objects in scikit-learn. It will require rethinking the decoding objects and refactoring them, especially GAT and EMS. At the same time, the objects should work smoothly for multi-class problems when applicable. The user interface should also be simplified. Decoding objects should internally call `EpochsVectorizer` to reshape the epochs data to 2D before running the algorithm. In summary, this project will involve a series of fixes for the decoding object.
+
+Related issues: [#2176](https://github.com/mne-tools/mne-python/issues/2176), [#2596](https://github.com/mne-tools/mne-python/issues/2596)
