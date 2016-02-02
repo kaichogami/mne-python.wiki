@@ -20,6 +20,7 @@ cases, volume template based analysis is the only viable choice (absence of t1 M
 ### Subgoals related to template functions for source reconstruction [SR] 
 
 1) SR on MNI template with EEG standard montage
+
 2) SR on MNI template with actual sensor positions
 
 ## Improve interoperability with major MEG and EEG software
