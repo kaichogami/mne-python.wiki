@@ -1,6 +1,22 @@
 **Important**: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
 
-MNE-Python is planning to participate in the GSOC 2015 under the  Python Software Foundation (PSF) umbrella. Here is our list of potential projects.
+MNE-Python is planning to participate in the GSOC 2016 under the  Python Software Foundation (PSF) umbrella. Here is our list of potential projects.
+
+## Volume based and template based source localization
+
+Difficulty: medium to difficult
+
+Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL)
+
+**Goal:** The aim of this project is to improve volume based and template based source localization and analysis.
+MNE is built on top of FreeSurfer and uses massively surface based analysis. However for certain use
+cases, volume based analysis has some pros (absence of t1 MRI volume, kids data, comparison
+with volume based fMRI analysis). Some subtasks are:
+
+- project surface estimates on to the volume
+- interoperability between volume estimates and standard neuroimaging atlases.
+- visualization of dipole fits in the volume
+- source reconstruction on MNI template with EEG standard montage
 
 ## Improve interoperability with major MEG and EEG software
 
@@ -13,7 +29,6 @@ to assemble arbitrary workflows between software packages we would like to do th
 and [BrainStorm](http://neuroimage.usc.edu/brainstorm/).
 
 **Goal:** Implement a flexible IO for popular software packages.
-
 
 Here, one challenge is to deal with the flexibility of these software packages. Fieldtrip for example does not
 impose a certain format on the data it reads and writes. What can be found in a Fieldtrip file can be very diverse with regard to underlying formats and processing stages.
