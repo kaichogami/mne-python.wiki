@@ -6,7 +6,7 @@ MNE-Python is planning to participate in the GSOC 2016 under the  Python Softwar
 
 Difficulty: medium to difficult
 
-Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL)
+Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Eric Larson](https://github.com/Eric89GXL), [Jaakko Leppakangas](https://github.com/jaeilepp)
 
 **Goal:** The aim of this project is to improve volume based and template based source localization and analysis.
 MNE is built on top of FreeSurfer and uses massively surface based analysis. However for certain use
@@ -22,7 +22,7 @@ with volume based fMRI analysis). Some subtasks are:
 
 Difficulty: Medium
 
-Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Mainak Jas](https://github.com/jasmainak)
+Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort](https://github.com/agramfort), [Mainak Jas](https://github.com/jasmainak), [Jaakko Leppakangas](https://github.com/jaeilepp)
 
 We recently added an IO for reading [EEGLAB](http://sccn.ucsd.edu/eeglab/) session files. In order to allow uesers
 to assemble arbitrary workflows between software packages we would like to do the same for [FieldTrip](http://www.fieldtriptoolbox.org/)
