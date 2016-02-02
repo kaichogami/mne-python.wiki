@@ -12,15 +12,15 @@ Possible Mentor: [Denis Engemann](https://github.com/dengemann), [Alex Gramfort]
 MNE is built on top of FreeSurfer and uses massively surface based analysis of individual MRI scans. However for certain use
 cases, volume template based analysis is the only viable choice (absence of t1 MRI volume, kids data). Some subtasks are:
 
-### These are in general useful to integrate existing volumetric with surface based source localization and should improve interpretability of results: 
+### Subgoals that are in general useful to integrate existing volumetric with surface based source localization and should improve interpretability of results: 
 - project surface estimates on to the volume. 
 - interoperability between volume estimates and standard neuroimaging atlases. 
 - visualization of dipole fits in the volume.
 
-### template functions for source reconstruction 
+### Subgoals related to template functions for source reconstruction [SR] 
 
-1) on MNI template with EEG standard montage
-2) on MNI template with actual sensor positions
+1) SR on MNI template with EEG standard montage
+2) SR on MNI template with actual sensor positions
 
 ## Improve interoperability with major MEG and EEG software
 
