@@ -2,7 +2,7 @@
 
 MNE-Python is planning to participate in the GSOC 2016 under the  Python Software Foundation (PSF) umbrella. Here is our list of potential projects.
 
-## Volume based and template based source localization
+# 1. Volume based and template based source localization
 
 Difficulty: medium to difficult
 
@@ -23,7 +23,7 @@ cases, volume template based analysis is the only viable choice (absence of t1 M
 
 2) SR on MNI template with actual sensor positions
 
-## Improve interoperability with major MEG and EEG software
+# 2. Improve interoperability with major MEG and EEG software
 
 Difficulty: Medium
 
@@ -39,7 +39,7 @@ Here, one challenge is to deal with the flexibility of these software packages. 
 impose a certain format on the data it reads and writes. What can be found in a Fieldtrip file can be very diverse with regard to underlying formats and processing stages.
 In other words, a good amount of testing is required to write an IO that supports most use cases and allows users to move certain aspects of their data analysis to MNE and vice versa.
 
-## Improve the decoding module
+# 3. Improve the decoding module
 
 Difficulty: medium to difficult
 
