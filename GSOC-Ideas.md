@@ -1,5 +1,7 @@
 **Important**: [Expectations for prospective students](http://wiki.python.org/moin/SummerOfCode/Expectations)
 
+and from PSF: https://wiki.python.org/moin/SummerOfCode/2016
+
 MNE-Python is planning to participate in the GSOC 2016 under the  Python Software Foundation (PSF) umbrella. Here is our list of potential projects.
 
 # 1. Volume based and template based source localization
