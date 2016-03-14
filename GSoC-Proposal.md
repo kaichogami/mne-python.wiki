@@ -66,7 +66,7 @@ Detailed Time-line
 22 April - 22 May
 -----------------
 
-Read documentation of MNE and Scikit-Kearn. Study about related topics of EEG
+Read documentation of MNE and Scikit-Learn. Study about related topics of EEG
 and machine learning algorithms. Make future goals clear, update or change
 schedule after discussing various strategies with mentor. Also a good time
 to solve related bugs.
