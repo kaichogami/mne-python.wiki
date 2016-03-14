@@ -39,15 +39,15 @@ other improvements needed as well, described as follows
    change would make it tough to unpickle.
    Related issue:https://github.com/mne-tools/mne-python/issues/2189
 
-3. Visulization of different decoding classes also needs work. This will
-   involve writing various plot functions. Aside from decoding, `viz` also
-   requires work in general and also writing its documentation.
+3. The visualization of several decoding classes also needs to be enhanced.
+   This will involve writing various plot functions. Aside from decoding, 
+   `viz` also requires work in general and also writing its documentation.
 
 4. Scikit-learn provides a nice interface to chain various steps of
-   preprocessing by using `pipeline`. This also makes easier to
+   preprocessing by using `Pipeline`. This also makes easier to
    perform grid-search over parameters. Here the aim would be to
    make it possible for various transformers, using decoding module
-   to be compatible with `sklearn.Pipeline`. Therefore it should be
+   to be compatible with `sklearn.pipeline`. Therefore it should be
    possible to preprocess using:
    ```
    make_pipeline(Filter(10, 30), Covariances(method='shrunk'),
