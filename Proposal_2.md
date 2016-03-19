@@ -1,0 +1,133 @@
+Decoding
+========
+In M/EEG decoding in simple terms means, to predict what the samples of
+brain signals corresponds to. Machine learning approaches are used for 
+predictions.
+The aim of the project would be to create scikit-learn compatible API for
+transformers and make it possible to pipeline a series of transformers and
+estimators.
+
+Project Detail
+==============
+
+Scikit-learn provides a nice interface to chain various steps of preprocessing
+by using `pipeline`. This also makes easier to perform grid-search over
+parameters. Here the aim would be to make it possible for various
+transformers, using decoding module to be compatible with scikit-learn.
+Therefore it should be possible to preprocess using:
+
+    mne_pipeline(steps = [Filter(10, 30), Covariances(method='shrunk'),
+                 Xdawn(n_components=4), TangentSpace(),
+                 SVM(kernal='linear')], info=info)`.
+
+
+As apparent from above example, a new class, similar to scikit-learn Pipeline
+is to be created.
+
+1. Should contain an `info` attribute to keep track of dimension,
+   sampling rate during the pipeline steps, as all transformers do not
+   work with the same dimension data, and some transformers might
+   resample the data which could be needed in the next step. The info
+   attribute must update itself after each transformer is applied.
+
+2. All transformers should follow scikit-learn API of accepting 2-D
+   `X`, target data and `y` target values. Therefore all transformers must
+   be updated accordingly. `EpochsVectorizer` will be quite useful here.
+
+3. One of the advantages of using Pipeline of scikit learn is to perform
+   grid search over parameters of all estimators at once. Therefore CV
+   must be external, meaning one can perform:
+             `grid_search(mne_pipeline_object, param_grid=params)`.
+
+
+Unlike scikit-learn, there is an additional parameter `info` which also makes
+it more readable. 
+Other than the above proposed API, which might require a lot of thinking and
+time, there are other objectives which could be included for gsoc or left for
+later.
+
+1. Implementation of a systemetic i/o for decoding objects. Currently
+   there is no uniform mechanism to store the classifiers and the
+   predicted values. `pickle` provides a nice way to store python
+   objects, although is extremely slow for `time-gen` module and an API
+   change would make it tough to unpickle.
+   Related issue:https://github.com/mne-tools/mne-python/issues/2189
+
+2. Enhance decoding objects to follow sklearn API. There are several sub-
+   tasks that needs to be taken care of
+
+   * GAT and EMS should work with `cross validation` and `grid-search`
+     method of scikit-learn. One should be able to successfuly execute
+     `cross_val_score(GAT, X, y)`. This refactor could become
+     challenging as decoding objects are fitted in multivariate way.
+     Related issue:https://github.com/mne-tools/mne-python/issues/2188
+
+   * Using `EpochsVectorizer` across various functions in decoding.
+     Scikit-learn object requires data to be 2-D. Therefore as an 
+     usabilty improvement, `EpochsVectorizer` should be called
+     internally.
+
+   * Make all decoding functions compatible with scikit-learn. `EMS`
+     doesn't follow sklearn API, therefore this would require total
+     refactoring. This falls in line with the first goal.
+
+3. Visulization of different decoding classes also needs work. This will
+   involve writing various plot functions. Aside from decoding, `viz` also
+   requires work in general and also writing its documentation.
+
+
+
+Timeline
+========
+
+Since, the above proposed API will require a lot of thinking, discussion, the
+estimated time to complete cannot be predicted well. The timeline will be used
+as a reference for the ideal time limit which may or may not be possible.
+
+23 April - 22 May
+-----------------
+
+Read documentation of mne and scikit-learn. Study about related topics of eeg
+and machine learning algorithms. Make future goals clear, update or change
+schedule after discussing various strategies with mentor. Also a good time
+to solve related bugs.
+
+23 May - 13 June
+---------------
+
+Create the basic framework of mne_pipeline. This should inherit the base class
+of scikit-learn Pipeline class as most attributes should mostly be the same.
+This will be challenging task as we have to consider various scenarios.
+
+14 June - 24 June
+----------------
+
+Write basic documentation, tests and make sure the class is covering all test
+cases, for example, updating info if data is resampled.
+
+24 June - 8 July
+-----------------
+
+Make sure various transformers across mne is following scikit-learn API. Some
+transformers might be needed to be created from scratch and should be included
+in decoding.transformers.py
+
+9 July - 16 July
+----------------
+
+Write tests, docs for the updated, new transformers and make sure mne_pipeline
+is working correctly.
+
+17 July - 31 July
+-----------------
+
+This is incase there is any delay in the prevoius objective and this time
+can be used for filling the gaps. If work is completed as expected, next
+tasks could be carried out.
+
+1 Aug - 23 August
+-----------------
+
+Time to complete the other objectives mentioned above, that is the i/o task,
+making GAT and EMS follow scikit-learn API and visualization. This could or
+could not be a part of gsoc depending on the remaining time.
