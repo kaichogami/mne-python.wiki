@@ -1,3 +1,23 @@
+###Sub organisation
+MNE-Python
+
+###Student Info
+
+* Name: Asish Panda
+* Alternate name: kaichogami
+* Email: asishrocks95@gmail.com
+* Telephone: +91-9556502516
+* Time Zone: +5:30 GMT
+* GSoC Blog: https://asishpanda.wordpress.com/
+
+###Code Sample
+* plot_image method in epochs: [#2993](https://github.com/mne-tools/mne-python/pull/2993)
+* pass string in scorer parameter: [#2973](https://github.com/mne-tools/mne-python/pull/2973)
+* added default values of epochs parameter: [#2921](https://github.com/mne-tools/mne-python/pull/2921)
+
+##Title
+MNE-Python: Implementation of series of Transformers and Pipeline 
+
 Decoding Brain Activity using Machine Learning of Time-Resolved Neuroimaging
 ============================================================================
 Magneto- and Electro-Encephalography (M/EEG) are neuroimaging techniques
@@ -93,50 +113,63 @@ Since, the above proposed API will require a lot of thinking, discussion, the
 estimated time to complete cannot be predicted well. The timeline will be used
 as a reference for the ideal time limit which may or may not be possible.
 
-23 April - 22 May
------------------
+#####23 April - 22 May
 
 Read documentation of mne and scikit-learn. Study about related topics of eeg
 and machine learning algorithms. Make future goals clear, update or change
 schedule after discussing various strategies with mentor. Also a good time
 to solve related bugs.
 
-23 May - 13 June
----------------
+#####23 May - 13 June
 
 Create the basic framework of mne_pipeline. This should inherit the base class
 of scikit-learn Pipeline class as most attributes should mostly be the same.
 This will be challenging task as we have to consider various scenarios.
 
-14 June - 24 June
-----------------
+#####14 June - 24 June
 
 Write basic documentation, tests and make sure the class is covering all test
 cases, for example, updating info if data is resampled.
 
-24 June - 8 July
------------------
+#####24 June - 8 July
 
 Make sure various transformers across mne is following scikit-learn API. Some
 transformers might be needed to be created from scratch and should be included
 in decoding.transformers.py
 
-9 July - 16 July
-----------------
+#####9 July - 16 July
 
 Write tests, docs for the updated, new transformers and make sure mne_pipeline
 is working correctly.
 
-17 July - 31 July
------------------
+#####17 July - 31 July
 
 This is incase there is any delay in the prevoius objective and this time
 can be used for filling the gaps. If work is completed as expected, next
 tasks could be carried out.
 
-1 Aug - 23 August
------------------
+#####1 Aug - 23 August
 
 Time to complete the other objectives mentioned above, that is the i/o task,
 making GAT and EMS follow scikit-learn API and visualization. This could or
 could not be a part of gsoc depending on the remaining time.
+
+___
+
+###Other Commitments
+I have no plans in summer except GSoC and therefore dedicate my whole time. My exams will last upto May 4th, therefore in the bonding period I'll be less available. I might have to take a leave of 3-5 days in between(not entirely sure) and I'll inform it before.
+I have only applied for this organisation.
+
+###Extra information
+
+######University Info
+* Name: International Institute of Information Technology, Bhubaneswar 
+* Major: Electronics and Telecommunication
+* Year: Third year
+* Expected Graduation: 2017
+* Degree: B.Tech
+
+######Other contact info
+* Other email: b213010@iiit-bh.ac.in
+* Homepage: http://kaichogami.github.io/
+* Twitter: https://twitter.com/kaichogami
