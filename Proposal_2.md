@@ -1,14 +1,23 @@
-Decoding
-========
-In M/EEG decoding in simple terms means, to predict what the samples of
-brain signals corresponds to. Machine learning approaches are used for 
-predictions.
-The aim of the project would be to create scikit-learn compatible API for
-transformers and make it possible to pipeline a series of transformers and
-estimators.
+Decoding Brain Activity using Machine Learning of Time-Resolved Neuroimaging
+============================================================================
+Magneto- and Electro-Encephalography (M/EEG) are neuroimaging techniques
+that can non-invasively record human brain activity typically using 
+~ 100-300 simultaneous sensors sampled at 1kHz. Because these sensors are
+positioned outside subjects' head, they capture a complex mixture of neural
+sources, and can be particularly challenging to analyze.
 
-Project Detail
-==============
+Machine learning (ML) algorithms recently proved to be extremely efficient at
+decoding these high-dimensional signals - that is: at inferring the neural
+and cognitive mechanisms and dynamics underlying the M/EEG recordings.
+
+The aim of the present project is to interface the signal processing functions
+already implemented in the [MNE-Python](http://martinos.org/mne/stable/) MEG analysis library with the 
+[Scikit-Learn](http://scikit-learn.org/) ML library. Specifically, we will implement a series of 
+transformers and a dedicated Pipeline with the same Application Program 
+Interface as Scikit-Learn.
+
+Project Details
+===============
 
 Scikit-learn provides a nice interface to chain various steps of preprocessing
 by using `pipeline`. This also makes easier to perform grid-search over
