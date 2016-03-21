@@ -57,7 +57,15 @@ Deliverables
 ============
 
 1.  Developing a series of transformers interfacing MNE-Python functions with
-Scikit-Learn API
+Scikit-Learn API. 
+
+This includes # XXX JRK: To be completed (roughly, to have an estimate of the work load)
+1.1 `Resampler` applies `mne.filter.resample` using a Scikit-Learn API
+1.2 `Covariance`
+1.3 `TimeFrequency`
+1.4 `Inverse`
+1.5 `Forward`
+...
 
 2. Developing a `MnePipeline` class that pipe these transformers, while keeping
 track of the dimensionality of the data.
@@ -74,21 +82,21 @@ By the end of the project it should thus be possible to do:
 
 The `MnePipeline` object that will be developed should:
 
-1. contain an `info` attribute to keep track of dimensions,
+2.1. contain an `info` attribute to keep track of dimensions,
    sampling rate, frequency range, sensor / source space etc at each
    pipeline step. The info attribute must update itself after each
    transformer is applied.
 
-2. accept transformers that follow Scikit-Learn API: i.e. input a 2-D
+2.2. accept transformers that follow Scikit-Learn API: i.e. input a 2-D
    `X` target data, and a 2-D `y` target values.
 
-3. be used in a cross-validation or a grid-search Scikit-Learn procedure.
+2.3. be used in a cross-validation or a grid-search Scikit-Learn procedure.
    i.e. be able to do:
    ```
    cross_val_score(this_mne_pipeline, X, y, cv=cv)
    ```
 
-4. Accept an additional parameter `info` which keeps track of the 
+2.4. Accept an additional parameter `info` which keeps track of the 
 dimensionality of the data, and allow each transformer to meaningfully
 process the data.
  
