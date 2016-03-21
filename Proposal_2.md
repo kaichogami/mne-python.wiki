@@ -40,10 +40,12 @@ Project Details
 ===============
 
 Scikit-learn provides a nice interface to chain various steps of preprocessing
-by using `pipeline`. This also makes easier to perform grid-search over
-parameters. Here the aim would be to make it possible for various
-transformers, using decoding module to be compatible with scikit-learn.
-Therefore it should be possible to preprocess using:
+by using `pipeline`. This also makes easier to perform grid-search and cross-
+validation over parameters and data. The aim of the project is to create an
+interface, to pipe various transformers following scikit-learn API. Consequently
+various transformers of MNE has to be developed so that they would be compatible
+with the above functionality. At the end of the project it should be be possible
+to create a `Pipeline` object using:
 
     mne_pipeline(steps = [Filter(10, 30), Covariances(method='shrunk'),
                  Xdawn(n_components=4), TangentSpace(),
@@ -64,9 +66,14 @@ is to be created.
    be updated accordingly. `EpochsVectorizer` will be quite useful here.
 
 3. One of the advantages of using Pipeline of scikit learn is to perform
-   grid search over parameters of all estimators at once. Therefore CV
-   must be external, meaning one can perform:
-             `grid_search(mne_pipeline_object, param_grid=params)`.
+   grid search over parameters of all estimators at once. The data could
+   also be cross-validated to avoid overfitting. However currently `GAT`
+   handles `CV` internally while scikit-learn encourages using `CV` by
+   calling a function externally. Therefore it should be possible to
+   perform `CV` and `grid-search` externally.
+   ```
+   cross_val_score(mne_pipeline_object, X, y, cv=cv)
+   ```
 
 
 Unlike scikit-learn, there is an additional parameter `info` which also makes
@@ -105,7 +112,6 @@ later.
    requires work in general and also writing its documentation.
 
 
-
 Timeline
 ========
 
@@ -123,7 +129,7 @@ to solve related bugs.
 #####23 May - 13 June
 
 Create the basic framework of mne_pipeline. This should inherit the base class
-of scikit-learn Pipeline class as most attributes should mostly be the same.
+of scikit-learn `Pipeline` class as most attributes should mostly be the same.
 This will be challenging task as we have to consider various scenarios.
 
 #####14 June - 24 June
@@ -133,9 +139,9 @@ cases, for example, updating info if data is resampled.
 
 #####24 June - 8 July
 
-Make sure various transformers across mne is following scikit-learn API. Some
-transformers might be needed to be created from scratch and should be included
-in decoding.transformers.py
+Make sure various transformers across mne is following scikit-learn API. New
+transformers have to be added in `mne.decoding.transformers` using the exsisitng
+functions in MNE.
 
 #####9 July - 16 July
 
