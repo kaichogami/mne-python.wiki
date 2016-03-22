@@ -39,7 +39,7 @@ Interface (API) as Scikit-Learn.
 Project Details
 ===============
 
-Scikit-Learn provides an efficient interface to chain various steps of
+`Scikit-Learn` provides an efficient interface to chain various steps of
 preprocessing by using `Pipeline` as well as their parametrization through
 grid-search and cross-validation procedures.
 
@@ -51,21 +51,21 @@ while others are applied in time-frequency-sensor space (3-dimensional) or
 even repetition-time-frequency-source space (4 dimensional).
 
 The aim of the project is to create an interface to pipe various signal
-transformers following Scikit-Learn API.
+transformers following `Scikit-Learn` API.
 
-Deliverables
+Deliverable
 ============
 
 1.  Developing a series of transformers interfacing MNE-Python functions with
-Scikit-Learn API. 
+`Scikit-Learn` API. 
 
 This includes # XXX JRK: To be completed (roughly, to have an estimate of the work load)
-1.1 `Resampler` applies `mne.filter.resample` using a Scikit-Learn API
-1.2 `Covariance`
-1.3 `TimeFrequency`
-1.4 `Inverse`
-1.5 `Forward`
-...
+* `Resampler` applies `mne.filter.resample` using a Scikit-Learn API
+* `Covariance`
+* `TimeFrequency`
+* `Inverse`
+* `Forward`
+* ...
 
 2. Developing a `MnePipeline` class that pipe these transformers, while keeping
 track of the dimensionality of the data.
@@ -80,25 +80,25 @@ By the end of the project it should thus be possible to do:
                 info=info)` # signal dimensionality
 
 
-The `MnePipeline` object that will be developed should:
+The `MnePipeline` object developed will
 
-2.1. contain an `info` attribute to keep track of dimensions,
-   sampling rate, frequency range, sensor / source space etc at each
-   pipeline step. The info attribute must update itself after each
-   transformer is applied.
+* Have an `info` attribute to keep track of dimensions,
+  sampling rate, frequency range, sensor / source space etc at each
+  pipeline step. The info attribute will update itself after each
+  transformer is applied.
 
-2.2. accept transformers that follow Scikit-Learn API: i.e. input a 2-D
-   `X` target data, and a 2-D `y` target values.
+* accept transformers that follow Scikit-Learn API: i.e. input 2-D
+  `X` target data, and 2-D `y` target values.
 
-2.3. be used in a cross-validation or a grid-search Scikit-Learn procedure.
-   i.e. be able to do:
+* be used in a cross-validation or a grid-search Scikit-Learn procedure.
+  i.e. will be able to do:
    ```
    cross_val_score(this_mne_pipeline, X, y, cv=cv)
    ```
 
-2.4. Accept an additional parameter `info` which keeps track of the 
-dimensionality of the data, and allow each transformer to meaningfully
-process the data.
+3. Accept an additional parameter `info` which keeps track of the 
+   dimensionality of the data, and allow each transformer to meaningfully
+   process the data.
  
 Optional deliverables if the primary objective is completed earlier than expected
 =================================================================================
@@ -111,19 +111,19 @@ Optional deliverables if the primary objective is completed earlier than expecte
 2. Refactor decoding objects to follow Scikit-Learn API. There are several sub-
    tasks that needs to be taken care of
 
-   * GAT and EMS should work with `cross validation` and `grid-search`
-     method of scikit-learn. One should be able to successfuly execute
+   * `GAT` and `EMS` should work with `cross validation` and `grid-search`
+     method of `scikit-learn`. One should be able to successfully execute
      `cross_val_score(GAT, X, y)`. This refactor could become
      challenging as decoding objects are fitted in multivariate way.
      Related issue:https://github.com/mne-tools/mne-python/issues/2188
 
    * Using `EpochsVectorizer` across various functions in decoding.
-     Scikit-learn object requires data to be 2-D. Therefore as an 
-     usabilty improvement, `EpochsVectorizer` should be called
+     `Scikit-Learn` object requires data to be 2-D. Therefore as an 
+     usability improvement, `EpochsVectorizer` should be called
      internally.
 
-   * Make all decoding functions compatible with scikit-learn. `EMS`
-     doesn't follow sklearn API, therefore this would require total
+   * Make all decoding functions compatible with `Scikit-Learn`. `EMS`
+     doesn't follow `Scikit-Learn` API, therefore this would require total
      refactoring. This falls in line with the first goal.
 
 3. Visualization of different decoding classes also needs work. This will
@@ -142,37 +142,45 @@ which may or may not be possible.
 Read documentation of mne and scikit-learn. Study about related topics of eeg
 and machine learning algorithms. Make future goals clear, update or change
 schedule after discussing various strategies with mentor. Also a good time
-to solve related bugs.
+to solve related bugs. Begin writing code once the approach has been drawn
+out.
 
-#####23 May - 13 June
 
-Create the basic framework of mne_pipeline. This should inherit the base class
-of scikit-learn `Pipeline` class as most attributes should mostly be the same.
-This will be challenging task as we have to consider various scenarios.
+#####23 May - 23 June
 
-#####14 June - 24 June
+* Define new transformer classes, which would follow `scikit-learn` standard of
+  2-D input and output. These will be based on the already existing `MNE` functions. 
 
-Write basic documentation, tests and make sure the class is covering all test
-cases, for example, updating info if data is resampled.
+* Must have a `fit` and `transform` method.
 
-#####24 June - 8 July
+* These new transformers will be written in `decoding.transformers.py`. The already
+  implemented transformers have to be refactored to follow a consistent input and
+  output system.
 
-Make sure various transformers across MNE is following Scikit-Learn API. New
-transformers have to be added in `mne.decoding.transformers` using the exsisting
-functions in MNE.
+* Write tests for each transformers.
 
-#####9 July - 16 July XXX JRK: Tests should always be written along the way
+#####24 June - 24 July
 
-Write tests, docs for the updated, new transformers and make sure mne_pipeline
-is working correctly.
+* Create the basic framework of `mne_pipeline`. This should inherit the base class
+  of scikit-learn `Pipeline` as most attributes will be the same.
 
-#####17 July - 31 July
+* Will be challenging task as we have to consider different dimensions
+  of the transformers.
 
-In case there is any delay in the previous objective and this time
-can be used for filling the gaps. If work is completed as expected, next
-tasks could be carried out.
+* Write tests and documentation in parallel while defining various functions. Each
+  function defined should be tested in all possible test cases. The already
+  implemented transformers compatible with scikit-learn in decoding module should
+  work seamlessly with `mne_pipeline`.
 
-#####1 Aug - 23 August  # XXX JRK: This last time period is too long since it is not a primary objective
+
+#####24 July - 10 August
+
+A buffer period. This in case deadline above area not met on time. This will also
+serve as a good period to review project by other community members and hopefully
+get it merged. 
+
+
+#####10 Aug - 23 August
 
 Time to complete the other objectives mentioned above, that is the i/o task,
 making GAT and EMS follow scikit-learn API and visualization. This could or
@@ -181,8 +189,8 @@ could not be a part of gsoc depending on the remaining time.
 ___
 
 ###Other Commitments  # XXX JRK: This is not sufficiently formal
-I have no plans in summer except GSoC and therefore dedicate my whole time. My exams will last up to May 4th, therefore in the bonding period I'll be less available. I might have to take a leave of 3-5 days in between (not entirely sure) and I'll inform it before.
-I have only applied for this organization.
+There will be no other responsibility for me, other than GSoC in the summer. However there is a slight possibility of taking leave, maybe 4-5 days for which I will inform in advance and make up by working more hours.
+Also note that my exam will last from 21 April - 4 May, during which I may not be able to work much.
 
 ###Extra information
 
